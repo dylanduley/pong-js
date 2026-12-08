@@ -1,13 +1,31 @@
+:root {
+    --bg: #f7f7f7;
+    --fg: #535353;
+}
+
+html,
+body {
+    height: 100%;
+}
+
 body {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
     margin: 0;
-    background: #f0f0f0;
+    background: var(--bg);
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+#game {
+    display: flex;
 }
 
 canvas {
-    background: #ffffff;
-    border: 2px solid #000000;
+    display: block;
+    image-rendering: pixelated;
+    touch-action: none;
+    cursor: pointer;
 }
